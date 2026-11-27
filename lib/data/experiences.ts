@@ -2,6 +2,41 @@ import { Experience } from '../types';
 
 export const experiences: Experience[] = [
     {
+        slug: 'google-swe',
+        company: 'Google',
+        logo: '/logos/google-logo.png',
+        role: 'Software Engineer',
+        duration: 'July 2026 - Present',
+        location: 'Full-time',
+        description: 'Working on the YouTube Creator Agents team to provide a better experience to YouTubers across the globe.',
+        responsibilities: [
+            'Building agentic experiences for YouTube creators on the Creator Agents team',
+            'Working to give creators across the globe a better experience on YouTube',
+        ],
+        achievements: [],
+        technologies: ['Python', 'LLMs', 'AI Agents', 'Google Cloud Platform'],
+        color: '#a78bfa',
+    },
+    {
+        slug: 'archways-ai-swe',
+        company: 'Archways AI',
+        logo: '/logos/archways-logo.png',
+        role: 'Software Engineer',
+        duration: 'December 2025 - June 2026',
+        location: 'London, UK - Remote',
+        description: 'Architected the rationalization engine and event-driven data pipeline powering software overlap detection and multi-vendor evaluation.',
+        responsibilities: [
+            'Architected the rationalization engine and event-driven data pipeline, utilizing vector clustering and LLMs to automate software overlap detection and requirement extraction across distributed data sources',
+            'Developed multi-vendor evaluation infrastructure to replace legacy pairwise comparison, significantly enhancing product capabilities',
+        ],
+        achievements: [
+            'Enabled seamless sales demos that directly contributed to new client acquisition',
+            'Replaced legacy pairwise comparison with multi-vendor evaluation',
+        ],
+        technologies: ['Python', 'LLMs', 'Vector Clustering', 'Event-Driven Architecture', 'Data Pipelines'],
+        color: '#98ff98',
+    },
+    {
         slug: 'google-swe-intern',
         company: 'Google',
         logo: '/logos/google-logo.png',
